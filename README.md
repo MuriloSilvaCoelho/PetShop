@@ -1,6 +1,6 @@
 1 - Diagrama de Classes
 
-<img width="2869" height="2666" alt="Diagrama de classes JPG" src="https://github.com/user-attachments/assets/10956cc9-37ff-4ca3-90ed-8546a8b13e73" />
+<img width="1482" height="1042" alt="Diagrama de Classes" src="https://github.com/user-attachments/assets/96fd61fc-b66d-40af-967c-0df49adee660" />
 
 
 2 - Diagrama de Sequência 
